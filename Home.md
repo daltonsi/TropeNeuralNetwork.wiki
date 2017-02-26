@@ -1,6 +1,7 @@
 # Trope-powered Neural Network for predicting Movie Prestige
 
 ### Introduction
+Movie producers make a simple but important decision: do we produce a movie or do we not?
 
 
 ### Data 
