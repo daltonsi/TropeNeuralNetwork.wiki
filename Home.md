@@ -9,6 +9,8 @@ All trope and movie data was scraped from TVTropes.com and Wikipedia by Sam Cart
 
 We are in the process of extracting additional data from IMDB, including genres, box office intake, and review scores, to create additional features for our neural network.
 
+IMDB data was retrieved using the IMDB and OMDB python packages.
+
 ### Methods
 In order to generate a baseline neural network, we needed to prepare a selection of input vectors to train the neural network. Of the movies available in Sam's data, we had 7,139 movies that had an available IMDB rating.  16380 tropes available. We created a giant, sparse vectors over the trope and movie dimensions with each trope as binary 1 or 0 for its presence in the film row. 
 
@@ -21,6 +23,20 @@ A notable feature we are using to develop our neural network is time series, tha
 Another feature we are utilizing is the Pearson correlation between a trope and the review scores of films it appears in, allowing us to gain a glimpse of what tropes are prevalent in well-rated and poorly-rated movies. Based on these correlations, we have also developed time series regression coefficients for the top and bottom 2,500 rated tropes.
 
 ### Findings & Analysis
+
+Top 5 tropes positively correlated with IMDB data:
+   - Oh, Crap  (0.109, 2.60e-19)
+   - Deadpan Snarker (0.117, 5.32e-22)
+   - Bookends (0.118, 3.09e-22)
+   - Foreshadowing (0.124, 2.13e-24)
+   - Bittersweet Ending (0.149, 1.81e-34)
+
+Bottom 5 tropes negatively correlated with IMDB data:
+   - Super Persistant Predator (-0.0870 , 1.008e-12)
+   - B-Movie (-0.0880, 1.01e-12)
+   - Final Girl (-0.0900, 1.77e-13)
+   - Stock Footage (-0.105, 6.17e-18)
+   - Dull Surprise (-0.138, 5.09e-30)
 
 ### Conclusions
 
