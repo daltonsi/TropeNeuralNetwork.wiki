@@ -3,7 +3,7 @@
 ### Introduction
 
 #### Story Yardsticks - A Call for Measuring Narrative Content
-Stories are incredibly complex data structures - capable of study in their structure, properties, composition, mechanisms as well as reactions from an audience. Authors and narratology scholars have produced a breadth of models for interpreting and understanding the structure of narrative characteristics and its various patterns and subcomponents.
+Stories are incredibly complex creations - capable of study in their structure, properties, composition, mechanisms as well as reactions from an audience. Authors and narratology scholars have produced a breadth of models for interpreting and understanding the structure of narrative characteristics and its various patterns and subcomponents.
 
 <p align="center">
 <img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/heros_journey.png?raw=true">
@@ -27,7 +27,9 @@ Stories are incredibly complex data structures - capable of study in their struc
 <font color="blue">Figure 3: James Harris's Periodic Table of Storytelling</font>
 </p>
 
-Stories are an incredibly complex data structures - an amalgamation of character traits, dramatic trends, narrative patterns and storytelling features. A 'GOOD' story contains a subset of all possible story data features that are distinct from a subset of a 'BAD' story. In theory, there are combinations of narrative features that are indicative of a 'Good' story, just as there are combinations of story features that are indicative of a 'Bad' story. This project is an attempt to examine the stories of movies as data structures, ones that can be measured and by their narrative structures, substructures and features and then weighed for their value. Given a methodology that can measure and weigh a movie's narrative composition, only then may we achieve a model that identifies narrative elements(compounds?) of success. To Production Companies, such a tool is a golden compass pointing to projects that will yield success and profit. To an audience, such a tool is a magical filter to movies that will best entertain and enlighten us. 
+Each of these models suggest a potential for representing narrative in an encoded data structure that may offer utility as a computational tool. Production companies could use such a tool to measure and weigh the narrative content of a project for its potential to resonate with an audience and/or generate profits. Online streaming users could benefit from improved recommendation engines through a more thorough analysis of narrative features. Generative and/or user choice-driven stories for interactive and virtual reality applications may be improved through the insights gleaned from the analysis of narrative structures.   
+
+
 
 
 
