@@ -9,10 +9,7 @@ Stories are an incredibly complex data structures - capable of study in their st
 <br><br>
 <font color="blue">Figure 1: Joseph Campbell's The Hero's Journey</font>
 </p>
-
-
-
-
+<br><br>
 <p align="center">
 <img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/vonnegut2.gif?raw=true">
 <br><br>
