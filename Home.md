@@ -7,7 +7,7 @@ Stories are an incredibly complex data structures - capable of study in their st
 <p align="center">
 <img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/heros_journey.png?raw=true">
 <br><br>
-Joseph Campbell's The Hero's Journey
+<font color="blue">Figure 1: Joseph Campbell's The Hero's Journey</font>
 </p>
 
 
