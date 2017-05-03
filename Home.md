@@ -22,7 +22,7 @@ Stories are incredibly complex data structures - capable of study in their struc
 <br><br>
 
 <p align="center">
-<https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/Periodic-Table-of-Storytelling.jpg?raw=true">
+<img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/Periodic-Table-of-Storytelling.jpg?raw=true">
 <br><br>
 <font color="blue">Figure 3: James Harris's Periodic Table of Storytelling</font>
 </p>
