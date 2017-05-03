@@ -6,9 +6,9 @@
 Stories are an incredibly complex data structures - capable of study in their structure, properties, composition, mechanisms and reactions from an audience. Authors and narratology scholars offer a breadth of models and narrative patterns for interpreting and understanding the narrative characteristics that are universal to all stories (or a subset stories) as well as unique characteristics that are distinct to specific story (or subset of stories). 
 <p align="center">
 <img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/heros_journey.png?raw=true">
-![alt text](https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/heros_journey.png?raw=true)
-</p>
+</br></br>
 Joseph Campbell's The Hero's Journey
+</p>
 
 ![alt text](https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/vonnegut_plot.png?raw=true)
 ![alt text](https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/vonnegut2.gif?raw=true)
