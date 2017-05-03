@@ -3,7 +3,7 @@
 ### Introduction
 
 #### Story Yardsticks - A Call for Measuring Narrative Content
-Stories are incredibly complex data structures - capable of study in their structure, properties, composition, mechanisms as well as reactions from an audience. Authors and narratology scholars offer a breadth of models for interpreting and understanding the structure of narrative characteristics and its various patterns and subcomponents.
+Stories are incredibly complex data structures - capable of study in their structure, properties, composition, mechanisms as well as reactions from an audience. Authors and narratology scholars have produced a breadth of models for interpreting and understanding the structure of narrative characteristics and its various patterns and subcomponents.
 
 <p align="center">
 <img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/heros_journey.png?raw=true">
