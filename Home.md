@@ -11,6 +11,8 @@ Stories are an incredibly complex data structures - capable of study in their st
 </p>
 
 
+
+
 <p align="center">
 <img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/vonnegut2.gif?raw=true">
 <br><br>
