@@ -10,19 +10,13 @@ Stories are an incredibly complex data structures - capable of study in their st
 <font color="blue">Figure 1: Joseph Campbell's The Hero's Journey</font>
 </p>
 
-<p align="center">
-<img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/vonnegut_plot.png?raw=true">
-<br><br>
-<font color="blue">Figure 2: Kurt Vonnegut's The Shape of Stories</font>
-</p>
 
 <p align="center">
 <img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/vonnegut2.gif?raw=true">
 <br><br>
-<font color="blue">Figure 1: Joseph Campbell's The Hero's Journey</font>
+<font color="blue">Figure 2: Kurt Vonnegut's The Shape of Stories</font>
 </p>
 
-Kurt Vonnegut's The Shape of Stories
 
 
 Stories are an incredibly complex data structures - an amalgamation of character traits, dramatic trends, narrative patterns and storytelling features. A 'GOOD' story contains a subset of all possible story data features that are distinct from a subset of a 'BAD' story. In theory, there are combinations of narrative features that are indicative of a 'Good' story, just as there are combinations of story features that are indicative of a 'Bad' story. This project is an attempt to examine the stories of movies as data structures, ones that can be measured and by their narrative structures, substructures and features and then weighed for their value. Given a methodology that can measure and weigh a movie's narrative composition, only then may we achieve a model that identifies narrative elements(compounds?) of success. To Production Companies, such a tool is a golden compass pointing to projects that will yield success and profit. To an audience, such a tool is a magical filter to movies that will best entertain and enlighten us. 
