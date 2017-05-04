@@ -48,7 +48,11 @@ The final training and test data were filtered from the raw data using the follo
 
 With the filters applied to the the raw data, the resulting data included 4,336 tropes for 6,708 movies.
 
-
+<p align="center">
+<img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/trope_frequency_top500.png?raw=true">
+<br><br>
+<font color="blue">Figure 4: Distribution of Trope Frequencies</font>
+</p>
 
 
 
