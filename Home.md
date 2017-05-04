@@ -1,6 +1,6 @@
 # Trope-powered Neural Network for predicting Movie Prestige
 
-### INTRODUCTION
+## INTRODUCTION
 
 #### Story Yardsticks - A Call for Measuring Narrative Content
 Stories are incredibly complex creations - capable of study in their structure, properties, composition, mechanisms as well as reactions from an audience. Authors and narratology scholars have produced a breadth of models for interpreting and understanding the structure of narrative characteristics and its various patterns and subcomponents.
@@ -39,7 +39,7 @@ TVtropes(http://tvtropes.org/) is an online community of users dedicated to view
 As a first step in exploring the utility of narrative data, this project aimed to explore the predictive power of the trope information for a movie's prestige. We created a neural network predictive model using the trope profile of a movie to predict a movie's IMDB rating. Given a model that accurately predicts a movie's IMDB rating using trope features allows us to comment on narrative metrics for success and the resulting implications for further research and the potential of narrative data-powered applications. 
 
 
-### Data 
+## Data 
 All trope and movie data was scraped from TVTropes.com and Wikipedia by Sam Carton(scarton@umich.edu) in November 2015. A total of 21,206 unique tropes and 13,138 movies were included in the tvtropes data. IMDB data - including IMDB rating - for each of the 13,138 movies was retrieved using the OMDB API in a python script. 
 
 The final training and test data were filtered from the raw data using the following criteria:
