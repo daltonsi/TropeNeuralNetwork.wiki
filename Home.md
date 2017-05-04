@@ -40,7 +40,7 @@ As a first step in exploring the utility of narrative data, this project aimed t
 
 
 ### Data 
-All trope and movie data was scraped from TVTropes.com and Wikipedia by Sam Carton(scarton@umich.edu) in November 2015. A total of 21,206 unique tropes and 13,138 movies were included in the tvtropes data. IMDB data - including IMDB rating - for each of the 13,138 movies was retrieved using the OMDB API. 
+All trope and movie data was scraped from TVTropes.com and Wikipedia by Sam Carton(scarton@umich.edu) in November 2015. A total of 21,206 unique tropes and 13,138 movies were included in the tvtropes data. IMDB data - including IMDB rating - for each of the 13,138 movies was retrieved using the OMDB API in a python script. 
 
 The final training and test data were filtered from the raw data using the following criteria:
 - Tropes with a frequency of 25 or less occurrences in the movie data are excluded.
