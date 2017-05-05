@@ -76,6 +76,16 @@ Below are the results for top 5 and bottom 5 tropes correlated with IMDB rating,
        - When victory came at a harsh price, when, for whatever reason, the heroes cannot fully enjoy the reward of their actions, when some irrevocable loss has happened during the course of the events, and nothing will ever be the same again.
        - http://tvtropes.org/pmwiki/pmwiki.php/Main/BittersweetEnding
 
+<p align="center">
+<img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/bittersweet_ending_3.jpg?raw=true">
+<br><br>
+<font color="blue">Lord of the Rings - The Return of the King (2003) </font>
+</p>
+
+   2. Foreshadowing
+       - 0.1284 (p-value: 4.57E-26)
+       - A clue or allusion embedded in the narrative that predicts some later event or revelation.
+       - http://tvtropes.org/pmwiki/pmwiki.php/Main/Foreshadowing
 
 In order to generate a baseline neural network, we needed to prepare a selection of input vectors to train the neural network. Of the movies available in Sam's data, we had 7,139 movies that had an available IMDB rating.  16380 tropes available. We created a giant, sparse vectors over the trope and movie dimensions with each trope as binary 1 or 0 for its presence in the film row. 
 
