@@ -71,7 +71,7 @@ Given the wide range of trope features, we calculated Pearson correlations betwe
 Below are the results for top 5 and bottom 5 tropes correlated with IMDB rating, which provide intuitive insights for using trope-features in the neural network model.
 
 ### Top 5 Tropes Correlated with IMDB Rating
-   1. Bittersweet Ending
+   ####1. Bittersweet Ending
        - 0.1458 (p-value: 3.11E-33)
        - When victory came at a harsh price, when, for whatever reason, the heroes cannot fully enjoy the reward of their actions, when some irrevocable loss has happened during the course of the events, and nothing will ever be the same again.
        - http://tvtropes.org/pmwiki/pmwiki.php/Main/BittersweetEnding
@@ -82,19 +82,19 @@ Below are the results for top 5 and bottom 5 tropes correlated with IMDB rating,
 <font color="blue">Lord of the Rings - The Return of the King (2003) </font>
 </p>
 
-   2. Foreshadowing
+  #### 2. Foreshadowing
        - 0.1284 (p-value: 4.57E-26)
        - A clue or allusion embedded in the narrative that predicts some later event or revelation.
        - http://tvtropes.org/pmwiki/pmwiki.php/Main/Foreshadowing
-   3. Deadpan Snarker
+  #### 3. Deadpan Snarker
        - 0.1221 (p-value: 1.08E-23)
        - A character prone to gnomic, sarcastic, sometimes bitter, occasionally whimsical asides. They can vary wildly from rare, funny one-liners to complete obnoxiousness.
        - http://tvtropes.org/pmwiki/pmwiki.php/Main/DeadpanSnarker
-   4. Bookends
+   ####4. Bookends
        - 0.1195 (p-value: 9.24E-23)
        - Matching scenes at the beginning and end of a story, often to show how things have changed through the course of the series, or to demonstrate that they haven't changed at all.
        - http://tvtropes.org/pmwiki/pmwiki.php/Main/BookEnds
-   5. Heroic BSOD
+  #### 5. Heroic BSOD
        - 0.1110 (p-value: 7.5E-20)
        - A stunning revelation or horrible event affects a character or someone they care deeply about, leaving them shocked to the point of mentally shutting down for a while
        - http://tvtropes.org/pmwiki/pmwiki.php/Main/HeroicBSOD
@@ -111,7 +111,7 @@ A crude subjective analysis of the top 5 tropes correlated IMDB rating suggest t
 
 
 ### Bottom 5 Tropes Correlated with IMDB Rating
-   1. Dull Surprise
+  #### 1. Dull Surprise
        - -0.1464 (p-value: 1.91E-33)
        - A vague, wispy look given by a character in response to something that, theoretically, should produce a more intense or specific expression of shock, horror, or revelation.
        - http://tvtropes.org/pmwiki/pmwiki.php/Main/DullSurprise
@@ -122,19 +122,19 @@ A crude subjective analysis of the top 5 tropes correlated IMDB rating suggest t
 <font color="blue">Twilight (2008) </font>
 </p>
 
-   2. Stock Footage
+  #### 2. Stock Footage
        - -0.1039 (p-value: 0.0000000000000000148)
        - A shot or series of shots reused in two or more productions.
        - http://tvtropes.org/pmwiki/pmwiki.php/Main/StockFootage
-   3. Super-Persistent Predator
+  #### 3. Super-Persistent Predator
        - -0.0902 (p-value: 0.000000000000139)
        - Villain, Monster or antagonistic force that pursues the protagonist in excess, often beyond the call of common sense.
        - http://tvtropes.org/pmwiki/pmwiki.php/Main/SuperPersistentPredator
-   4. B-Movie
+  #### 4. B-Movie
        - -0.0893 (p-value: 0.000000000000238)
        - Productions explicitly intended to be cheap, disposable entertainment.
        - http://tvtropes.org/pmwiki/pmwiki.php/Main/BMovie
-   5. Numbered Sequels
+  #### 5. Numbered Sequels
        - -0.0883 (p-value: 0.000000000000428)
        - A stunning revelation or horrible event affects a character or someone they care deeply about, leaving them shocked to the point of mentally shutting down for a while
        - http://tvtropes.org/pmwiki/pmwiki.php/Main/NumberedSequels
