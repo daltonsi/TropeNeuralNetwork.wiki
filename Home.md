@@ -98,7 +98,11 @@ Below are the results for top 5 and bottom 5 tropes correlated with IMDB rating,
        - 0.1110 (p-value: 7.5E-20)
        - A stunning revelation or horrible event affects a character or someone they care deeply about, leaving them shocked to the point of mentally shutting down for a while
        - http://tvtropes.org/pmwiki/pmwiki.php/Main/HeroicBSOD
-
+<p align="center">
+<img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/heroic_bsod.jpg?raw=true">
+<br><br>
+<font color="blue">The Dark Knight (2008) </font>
+</p>
 
 In order to generate a baseline neural network, we needed to prepare a selection of input vectors to train the neural network. Of the movies available in Sam's data, we had 7,139 movies that had an available IMDB rating.  16380 tropes available. We created a giant, sparse vectors over the trope and movie dimensions with each trope as binary 1 or 0 for its presence in the film row. 
 
