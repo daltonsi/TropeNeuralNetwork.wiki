@@ -140,8 +140,7 @@ A crude subjective analysis of the top 5 tropes correlated IMDB rating suggest t
        - http://tvtropes.org/pmwiki/pmwiki.php/Main/NumberedSequels
 
 <p align="center">
-<img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/named_sequels.jpg?raw=true
-">
+<img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/named_sequels.jpg?raw=true">
 <br><br>
 <font color="blue">Shrek Forever After (2010) </font>
 </p>
