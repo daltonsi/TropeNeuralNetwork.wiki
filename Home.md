@@ -153,6 +153,7 @@ A crude subjective analysis of the Bottom 5 tropes correlated IMDB rating sugges
 - Cheap Thrills (B-Movie, Stock Footage, Super Persistent Predator)
 - Bad Acting (Dual Surprise,B-Movie)
 
+This preliminary trope analysis generated both statistical and intuitive support for using narrative features - tropes - in the training of a neural network model for predicting IMDB rating. 
 
 
 In order to generate a baseline neural network, we needed to prepare a selection of input vectors to train the neural network. Of the movies available in Sam's data, we had 7,139 movies that had an available IMDB rating.  16380 tropes available. We created a giant, sparse vectors over the trope and movie dimensions with each trope as binary 1 or 0 for its presence in the film row. 
