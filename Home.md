@@ -70,7 +70,7 @@ Given the wide range of trope features, we calculated Pearson correlations betwe
 
 Below are the results for top 5 and bottom 5 tropes correlated with IMDB rating, which provide intuitive insights for using trope-features in the neural network model.
 
-- Top 5 Tropes Correlated with IMDB Rating
+### Top 5 Tropes Correlated with IMDB Rating
    1. Bittersweet Ending
        - 0.1458 (p-value: 3.11E-33)
        - When victory came at a harsh price, when, for whatever reason, the heroes cannot fully enjoy the reward of their actions, when some irrevocable loss has happened during the course of the events, and nothing will ever be the same again.
@@ -110,7 +110,7 @@ A crude subjective analysis of the top 5 tropes correlated IMDB rating suggest t
 - Wit/comedic relief (Deadpan Snarker)
 
 
-- Bottom 5 Tropes Correlated with IMDB Rating
+### Bottom 5 Tropes Correlated with IMDB Rating
    1. Dull Surprise
        - -0.1464 (p-value: 1.91E-33)
        - A vague, wispy look given by a character in response to something that, theoretically, should produce a more intense or specific expression of shock, horror, or revelation.
