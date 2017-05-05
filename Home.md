@@ -109,6 +109,53 @@ A crude subjective analysis of the top 5 tropes correlated IMDB rating suggest t
 - Dramatic stakes/unrest (Heroic BSOD/Bittersweet Ending)
 - Wit/comedic relief (Deadpan Snarker)
 
+
+- Bottom 5 Tropes Correlated with IMDB Rating
+   1. Dull Surprise
+       - -0.1464 (p-value: 1.91E-33)
+       - A vague, wispy look given by a character in response to something that, theoretically, should produce a more intense or specific expression of shock, horror, or revelation.
+       - http://tvtropes.org/pmwiki/pmwiki.php/Main/DullSurprise
+
+<p align="center">
+<img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/dull_surprise.JPG?raw=true">
+<br><br>
+<font color="blue">Twilight (2008) </font>
+</p>
+
+   2. Stock Footage
+       - -0.1039 (p-value: 0.0000000000000000148)
+       - A shot or series of shots reused in two or more productions.
+       - http://tvtropes.org/pmwiki/pmwiki.php/Main/StockFootage
+   3. Super-Persistent Predator
+       - -0.0902 (p-value: 0.000000000000139)
+       - Villain, Monster or antagonistic force that pursues the protagonist in excess, often beyond the call of common sense.
+       - http://tvtropes.org/pmwiki/pmwiki.php/Main/SuperPersistentPredator
+   4. B-Movie
+       - -0.0893 (p-value: 0.000000000000238)
+       - Productions explicitly intended to be cheap, disposable entertainment.
+       - http://tvtropes.org/pmwiki/pmwiki.php/Main/BMovie
+   5. Numbered Sequels
+       - -0.0883 (p-value: 0.000000000000428)
+       - A stunning revelation or horrible event affects a character or someone they care deeply about, leaving them shocked to the point of mentally shutting down for a while
+       - http://tvtropes.org/pmwiki/pmwiki.php/Main/NumberedSequels
+
+<p align="center">
+<img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/named_sequels.jpg?raw=true
+">
+<br><br>
+<font color="blue">Shrek Forever After (2010) </font>
+</p>
+
+
+
+A crude subjective analysis of the Bottom 5 tropes correlated IMDB rating suggest the following intuitive narrative characteristics of unsuccessful movies:
+- Slasher Films (Super Persistent Predator)
+- Cheap Production/“Lazy” Filmmaking (B-Movie, Stock Footage, Dull Surprise, Numbered Sequels)
+- Cheap Thrills (B-Movie, Stock Footage, Super Persistent Predator)
+- Bad Acting (Dual Surprise,B-Movie)
+
+
+
 In order to generate a baseline neural network, we needed to prepare a selection of input vectors to train the neural network. Of the movies available in Sam's data, we had 7,139 movies that had an available IMDB rating.  16380 tropes available. We created a giant, sparse vectors over the trope and movie dimensions with each trope as binary 1 or 0 for its presence in the film row. 
 
 With the master data table constructed and the corresponding IMDB ratings added, we needed to select a sample of tropes to serve as a simple input vector for a baseline neural network. To make a sub-selection of tropes, we ran correlations between a film's IMDB rating and each trope. The Pearson's correlation coefficient could either be positively associated with IMDB rating or negatively associated with IMDB rating. For the initial input vector for the baseline model, we selected the top 25 (most positively correlated) tropes and bottom 25 (most negatively correlated) tropes with IMDB rating. Of the final 50 tropes, the strongest correlation was 0.149 and the weakest was -0.138. 
