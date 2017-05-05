@@ -50,7 +50,7 @@ A total of 4,336 tropes and 6,708 movies were selected from the raw data to trai
 
 <p align="center">
 <img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/trope_frequency_top500.png?raw=true">
-
+<br><br>
 <font color="blue">Figure 4: Distribution of Trope Frequencies</font>
 </p>
 
@@ -62,7 +62,7 @@ Given the wide range of trope features, we calculated Pearson correlations betwe
 
 <p align="center">
 <img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/Best_Worst_Plot_Comparison.png?raw=true">
-
+<br><br>
 <font color="blue">Figure 5: Correlations with IMDB rating for Best and Worst tropes</font>
 </p>
 
