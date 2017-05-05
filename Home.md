@@ -42,11 +42,11 @@ As a first step in exploring the utility of narrative data, this project aimed t
 ## Data 
 All trope and movie data was scraped from TVTropes.com and Wikipedia by Sam Carton(scarton@umich.edu) in November 2015. A total of 21,206 unique tropes and 13,138 movies were included in the tvtropes data. IMDB data - including IMDB rating - for each of the 13,138 movies was retrieved using the OMDB API in a python script. 
 
-The final training and test data were filtered from the raw data using the following criteria:
+The raw data was filtered using the following criteria:
 - Tropes with a frequency of 25 or less occurrences in the movie data are excluded.
 - Movies without an IMDB rating are excluded.
 
-With the filters applied to the the raw data, the resulting data included 4,336 tropes for 6,708 movies.
+A total of 4,336 tropes and 6,708 movies were selected from the raw data to train and test the neural network.
 
 <p align="center">
 <img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/trope_frequency_top500.png?raw=true">
@@ -55,8 +55,26 @@ With the filters applied to the the raw data, the resulting data included 4,336 
 </p>
 
 
-
 ## Methods
+
+### Feature Selection
+Given the wide range of trope features, we calculated Pearson correlations between each trope and IMDB rating. Coefficients ranged from +/- 0.15 with p-values <<< 0.05. 
+
+<p align="center">
+<img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/Best_Worst_Plot_Comparison.png?raw=true">
+<br><br>
+<font color="blue">Figure 5: Correlations with IMDB rating for Best and Worst tropes</font>
+</p>
+
+Below are the results for top 5 and bottom 5 tropes correlated with IMDB rating, which provide intuitive insights for using trope-features in the neural network model.
+
+- Top 5 Tropes Correlated with IMDB Rating
+   1. Bittersweet Ending
+       - 0.1458 (p-value: 3.11E-33)
+       - When victory came at a harsh price, when, for whatever reason, the heroes cannot fully enjoy the reward of their actions, when some irrevocable loss has happened during the course of the events, and nothing will ever be the same again.
+       - http://tvtropes.org/pmwiki/pmwiki.php/Main/BittersweetEnding
+
+
 In order to generate a baseline neural network, we needed to prepare a selection of input vectors to train the neural network. Of the movies available in Sam's data, we had 7,139 movies that had an available IMDB rating.  16380 tropes available. We created a giant, sparse vectors over the trope and movie dimensions with each trope as binary 1 or 0 for its presence in the film row. 
 
 With the master data table constructed and the corresponding IMDB ratings added, we needed to select a sample of tropes to serve as a simple input vector for a baseline neural network. To make a sub-selection of tropes, we ran correlations between a film's IMDB rating and each trope. The Pearson's correlation coefficient could either be positively associated with IMDB rating or negatively associated with IMDB rating. For the initial input vector for the baseline model, we selected the top 25 (most positively correlated) tropes and bottom 25 (most negatively correlated) tropes with IMDB rating. Of the final 50 tropes, the strongest correlation was 0.149 and the weakest was -0.138. 
