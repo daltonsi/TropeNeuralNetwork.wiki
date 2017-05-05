@@ -104,6 +104,11 @@ Below are the results for top 5 and bottom 5 tropes correlated with IMDB rating,
 <font color="blue">The Dark Knight (2008) </font>
 </p>
 
+A crude subjective analysis of the top 5 tropes correlated IMDB rating suggest the following intuitive narrative characteristics of highly successful movies:
+- Narrative Structural Intent (Bookends/Foreshadowing)
+- Dramatic stakes/unrest (Heroic BSOD/Bittersweet Ending)
+- Wit/comedic relief (Deadpan Snarker)
+
 In order to generate a baseline neural network, we needed to prepare a selection of input vectors to train the neural network. Of the movies available in Sam's data, we had 7,139 movies that had an available IMDB rating.  16380 tropes available. We created a giant, sparse vectors over the trope and movie dimensions with each trope as binary 1 or 0 for its presence in the film row. 
 
 With the master data table constructed and the corresponding IMDB ratings added, we needed to select a sample of tropes to serve as a simple input vector for a baseline neural network. To make a sub-selection of tropes, we ran correlations between a film's IMDB rating and each trope. The Pearson's correlation coefficient could either be positively associated with IMDB rating or negatively associated with IMDB rating. For the initial input vector for the baseline model, we selected the top 25 (most positively correlated) tropes and bottom 25 (most negatively correlated) tropes with IMDB rating. Of the final 50 tropes, the strongest correlation was 0.149 and the weakest was -0.138. 
