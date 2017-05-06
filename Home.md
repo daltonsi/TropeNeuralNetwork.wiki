@@ -156,13 +156,21 @@ A crude subjective analysis of the Bottom 5 tropes correlated IMDB rating sugges
 This preliminary trope analysis generated both statistical and intuitive support for using narrative features - tropes - in the training of a neural network model for predicting IMDB rating. 
 
 ### Building the Training/Test Data
-Given the support of the trope correlation analysis, the master data table includes each trope as an individual feature as well as select IMDB data variables(e.g. Runtime) 
+Given the support of the trope correlation analysis, the baseline master data table includes each trope as an individual feature as well as select IMDB data variables(e.g. Runtime) 
+
 <p align="center">
 <img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/trope_data_table.png?raw=true">
 <br><br>
 <font color="blue">Figure 6: Data Table Sample </font>
 </p>
 
+In addition to the one hot vectors for each trope and select IMDB data, we brainstormed other opportunities to explore the trope data and generate additional features (Trope Clustering, Trope Hierarchies, Time Series and more - see LIMITATIONS and FURTHER WORK) As a first step in generating complex trope features, we calculated regression coefficients for the times series of each trope (normalized by number of movies per year). The time series coefficients for the tropes of a particular movie were then averaged and included as an overall trope time series feature score with the hope of accounting some signals related to trope usage over time. 
+
+<p align="center">
+<img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/time_series_example.png?raw=true">
+<br><br>
+<font color="blue">Figure 7: Time Series Regression Analysis - Shout Out </font>
+</p>
 
 
 In order to generate a baseline neural network, we needed to prepare a selection of input vectors to train the neural network. Of the movies available in Sam's data, we had 7,139 movies that had an available IMDB rating.  16380 tropes available. We created a giant, sparse vectors over the trope and movie dimensions with each trope as binary 1 or 0 for its presence in the film row. 
