@@ -192,7 +192,7 @@ A notable feature we are using to develop our neural network is time series, tha
 
 
 ## Results
-
+Mean Squared Error = 1.022
 
 
 ## Conclusions
