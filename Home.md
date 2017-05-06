@@ -205,3 +205,8 @@ A notable feature we are using to develop our neural network is time series, tha
 ### Capturing Better Trope Features 
 
 ### Multi-Modal Comparison
+
+## Appendix
+
+### Presentation Poster
+![alt text](https://github.com/daltonsi/TropeNeuralNetwork/blob/master/poster.png?raw=true)
