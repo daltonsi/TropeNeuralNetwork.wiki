@@ -155,6 +155,15 @@ A crude subjective analysis of the Bottom 5 tropes correlated IMDB rating sugges
 
 This preliminary trope analysis generated both statistical and intuitive support for using narrative features - tropes - in the training of a neural network model for predicting IMDB rating. 
 
+### Building the Training/Test Data
+Given the support of the trope correlation analysis, the master data table includes each trope as an individual feature as well as select IMDB data variables(e.g. Runtime) 
+<p align="center">
+<img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/trope_data_table.png?raw=true">
+<br><br>
+<font color="blue">Figure 6: Data Table Sample </font>
+</p>
+
+
 
 In order to generate a baseline neural network, we needed to prepare a selection of input vectors to train the neural network. Of the movies available in Sam's data, we had 7,139 movies that had an available IMDB rating.  16380 tropes available. We created a giant, sparse vectors over the trope and movie dimensions with each trope as binary 1 or 0 for its presence in the film row. 
 
@@ -168,19 +177,7 @@ Another feature we are utilizing is the Pearson correlation between a trope and 
 
 ### Findings & Analysis
 
-Top 5 tropes positively correlated with IMDB data:
-   - Oh, Crap  (0.109, 2.60e-19)
-   - Deadpan Snarker (0.117, 5.32e-22)
-   - Bookends (0.118, 3.09e-22)
-   - Foreshadowing (0.124, 2.13e-24)
-   - Bittersweet Ending (0.149, 1.81e-34)
 
-Bottom 5 tropes negatively correlated with IMDB data:
-   - Super Persistant Predator (-0.0870 , 1.008e-12)
-   - B-Movie (-0.0880, 1.01e-12)
-   - Final Girl (-0.0900, 1.77e-13)
-   - Stock Footage (-0.105, 6.17e-18)
-   - Dull Surprise (-0.138, 5.09e-30)
 
 ### Conclusions
 
