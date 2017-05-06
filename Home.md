@@ -71,7 +71,7 @@ Given the wide range of trope features, we calculated Pearson correlations betwe
 Below are the results for top 5 and bottom 5 tropes correlated with IMDB rating, which provide intuitive insights for using trope-features in the neural network model.
 
 ### Top 5 Tropes Correlated with IMDB Rating
-   ####1. Bittersweet Ending
+   #### 1. Bittersweet Ending
        - 0.1458 (p-value: 3.11E-33)
        - When victory came at a harsh price, when, for whatever reason, the heroes cannot fully enjoy the reward of their actions, when some irrevocable loss has happened during the course of the events, and nothing will ever be the same again.
        - http://tvtropes.org/pmwiki/pmwiki.php/Main/BittersweetEnding
@@ -90,7 +90,7 @@ Below are the results for top 5 and bottom 5 tropes correlated with IMDB rating,
        - 0.1221 (p-value: 1.08E-23)
        - A character prone to gnomic, sarcastic, sometimes bitter, occasionally whimsical asides. They can vary wildly from rare, funny one-liners to complete obnoxiousness.
        - http://tvtropes.org/pmwiki/pmwiki.php/Main/DeadpanSnarker
-   ####4. Bookends
+   #### 4. Bookends
        - 0.1195 (p-value: 9.24E-23)
        - Matching scenes at the beginning and end of a story, often to show how things have changed through the course of the series, or to demonstrate that they haven't changed at all.
        - http://tvtropes.org/pmwiki/pmwiki.php/Main/BookEnds
