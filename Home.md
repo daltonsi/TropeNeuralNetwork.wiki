@@ -201,10 +201,13 @@ A notable feature we are using to develop our neural network is time series, tha
 
 
 ### Using Wiki Community Data
+While TVtropes shares community customs for writing and maintaining the catalogue of tropes(http://tvtropes.org/pmwiki/pmwiki.php/Administrivia/TVTropesCustoms), there are no benchmarks for completion. Tasks related to naming tropes and maintaining an accurate and complete tagging of movies are largely dependent on the behavior and interest of the wiki community. As a result, popular movies would receive more interest/better tagging. Unpopular projects would have less favorable attention. Thus, there are inherent biases in the wiki community and the data they generate that can be acknowledged, even if those biases are not fully understood for this project. 
 
 ### Capturing Better Trope Features 
+For many tropes, the wiki community groups subsets of tropes into categories and hierarchies. Our methodology treats as trope as a distinct unit, which is not the case. Our filtering techniques removed tropes with lower frequency, yet they may in fact be a specialized trope in a more generic category. Further work could explore the organization of tropes to capture trope information in a more meaningful manner.  
 
 ### Multi-Modal Comparison
+Neural Networks offer one of many models for the prediction task of this work. Further work could compare the performance of the neural network against other machine learning models.  Doing so would further elucidate the advantages and disadvantages of using neural networks to capture and use trope information.
 
 ## Appendix
 
