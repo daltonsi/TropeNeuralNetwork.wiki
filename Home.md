@@ -172,9 +172,17 @@ In addition to the one hot vectors for each trope and select IMDB data, we brain
 <font color="blue">Figure 7: Time Series Regression Analysis - Shout Out </font>
 </p>
 
-Given the final master table including trope feature, IMDB data features and a trope time series score, we randomly divided the 6,708 movies into a training dataset of 5,366 movies and a test data set of 1,342 movies.
+Given the final master table including trope feature, IMDB data features and a trope time series score, we randomly divided the 6,708 movies into a training dataset of 5,366 movies and a test dataset of 1,342 movies.
 
 ### Building and Training the Neural Network
+
+To build the neural network, we used the Keras Deep Learning Library(https://keras.io/) for Python. 
+
+<p align="center">
+<img src="https://github.com/daltonsi/TropeNeuralNetwork/blob/master/pictures/neural_network_viz.png?raw=true">
+<br><br>
+<font color="blue">Figure 8: Trope Neural Network for Predicting IMDB Rating </font>
+</p>
 
 In order to generate a baseline neural network, we needed to prepare a selection of input vectors to train the neural network. Of the movies available in Sam's data, we had 7,139 movies that had an available IMDB rating.  16380 tropes available. We created a giant, sparse vectors over the trope and movie dimensions with each trope as binary 1 or 0 for its presence in the film row. 
 
