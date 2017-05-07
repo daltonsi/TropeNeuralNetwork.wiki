@@ -197,7 +197,8 @@ A notable feature we are using to develop our neural network is time series, tha
 ## Results
 
 ### Baseline Model
-- Mean Squared Error = 1.66 using Movie Year only
+- Mean Squared Error = 1.660
+- IMDB Movie Year only
 - 1 Hidden Layer
 - 100 Epochs
 - Batch Size = 5
