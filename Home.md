@@ -195,6 +195,10 @@ A notable feature we are using to develop our neural network is time series, tha
 
 
 ## Results
+Baseline Model
+Mean Squared Error = 1.66 using Movie Year only
+
+Best Model
 Mean Squared Error = 1.022
 
 
