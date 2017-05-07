@@ -197,16 +197,16 @@ A notable feature we are using to develop our neural network is time series, tha
 ## Results
 
 ### Baseline Model
-Mean Squared Error = 1.66 using Movie Year only
-1 Hidden Layer
-100 Epochs
-Batch Size = 5
+- Mean Squared Error = 1.66 using Movie Year only
+- 1 Hidden Layer
+- 100 Epochs
+- Batch Size = 5
 
 ### Best Model
-Mean Squared Error = 1.022
-3 Hidden Layers (2150,1000 and 500 nodes respectively)
-120 Epochs
-Batch Size = 10
+- Mean Squared Error = 1.022
+- 3 Hidden Layers (2150, 1000 and 500 nodes respectively)
+- 120 Epochs
+- Batch Size = 10
 
 
 ## Conclusions
