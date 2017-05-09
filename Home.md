@@ -212,6 +212,8 @@ A notable feature we are using to develop our neural network is time series, tha
 
 ## Conclusions
 
+Trope information is meaningful and tropes can be a mechanism for capturing and using narrative information. 
+
 ## Limitations and Further Work
 
 
